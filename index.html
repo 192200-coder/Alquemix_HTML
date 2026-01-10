@@ -422,11 +422,6 @@
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
               Descargar
             </button>
-
-            <button class="btn btn-secondary" id="microsoftBtn">
-              <svg fill="currentColor" viewBox="0 0 24 24"><path d="M11.4 24H0V12.6H11.4V24ZM24 24H12.6V12.6H24V24ZM11.4 11.4H0V0H11.4V11.4ZM24 11.4H12.6V0H24V11.4Z"/></svg>
-              Ver en Microsoft Store
-            </button>
           </div>
 
           <div class="pegi-rating">
@@ -550,10 +545,6 @@
       link.click();
       document.body.removeChild(link);
       alert("Descarga iniciada. La APK se guardará como 'Alquemix.apk'");
-    });
-
-    document.getElementById('microsoftBtn').addEventListener('click', () => {
-      window.open("https://www.microsoft.com/store", "_blank");
     });
   </script>
 </body>
